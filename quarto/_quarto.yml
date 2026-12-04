@@ -75,7 +75,9 @@ project:
     - "10/slides_multidarray.qmd"
     - "11/example.qmd"
     - "11/exercises_numpy_riddles.qmd"
+    - "11/exercises_numpy_riddles_solutions.qmd"
     - "11/exercises_python_riddles.qmd"
+    - "11/exercises_python_riddles_solutions.qmd"
     - "11/exercises_riddles.qmd"
     - "11/lecture_beyond_the_notebook.qmd"
     - "11/slides_beyond_and_riddles.qmd"
@@ -205,10 +207,10 @@ website:
             href: 10/exercises_part1_solutions.qmd
           - text: "10 - Part 2 Solutions"
             href: 10/exercises_part2_solutions.qmd
-      #     - text: "11 - NumPy Riddles Solutions"
-      #       href: 11/exercises_numpy_riddles_solutions.qmd
-      #     - text: "11 - Python Riddles Solutions"
-      #       href: 11/exercises_python_riddles_solutions.qmd
+          - text: "11 - NumPy Riddles Solutions"
+            href: 11/exercises_numpy_riddles_solutions.qmd
+          - text: "11 - Python Riddles Solutions"
+            href: 11/exercises_python_riddles_solutions.qmd
       #     - text: "13 - Pandas Basics Solutions"
       #       href: 13/exercises_pandas_basics_solutions.qmd
       #     - text: "14 - Pandas Preprocessing Solutions"
@@ -331,11 +333,11 @@ website:
         contents:
           - 11/lecture_beyond_the_notebook.qmd
           - 11/exercises_riddles.qmd
-          # - text: "Solutions - NumPy Riddles"
-            # href: 11/exercises_numpy_riddles_solutions.qmd
+          - text: "Solutions - NumPy Riddles"
+            href: 11/exercises_numpy_riddles_solutions.qmd
           - 11/exercises_python_riddles.qmd
-          # - text: "Solutions - Python Riddles"
-          #   href: 11/exercises_python_riddles_solutions.qmd
+          - text: "Solutions - Python Riddles"
+            href: 11/exercises_python_riddles_solutions.qmd
           - 11/example.qmd
 
       # - section: "12 Winter break"
