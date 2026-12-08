@@ -228,18 +228,11 @@
     ]
   },
   {
-    "objectID": "11/slides_beyond_and_riddles.html",
-    "href": "11/slides_beyond_and_riddles.html",
-    "title": "Beyond the Notebook and some riddles",
-    "section": "",
-    "text": "Explore alternative ways to interact with Python code beyond Jupyter Notebooks\nDiscover some basic file management tools\nConsolidate your Python understanding with a few riddles"
-  },
-  {
     "objectID": "11/slides_beyond_and_riddles.html#today",
     "href": "11/slides_beyond_and_riddles.html#today",
     "title": "Beyond the Notebook and some riddles",
-    "section": "",
-    "text": "Explore alternative ways to interact with Python code beyond Jupyter Notebooks\nDiscover some basic file management tools\nConsolidate your Python understanding with a few riddles"
+    "section": "Today",
+    "text": "Today\n\nExplore alternative ways to interact with Python code beyond Jupyter Notebooks\nDiscover some basic file management tools\nConsolidate your Python understanding with a few riddles"
   },
   {
     "objectID": "11/slides_beyond_and_riddles.html#aims",
@@ -413,18 +406,11 @@
     "text": "Solve the following numpy riddles using numpy and its documentation.\nIf possible, work in the pair programming paradigm: work in pairs, with one person taking the role of the driver (writing the code) and one taking the role of the navigator (reading and understanding the documentation). Alternate the roles. Try to find solutions that are short (i.e. few line sof code) but easy to understand.\n\n\n\n\n\n\nDiagonal Sum:\n\nRiddle: Write a function that takes a square 2D NumPy array as input and returns the sum of the elements along the main diagonal.\nExample: diagonal_sum([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) -&gt; 15\n\n\n\n\n\n\n\nUnique Elements Count:\n\nRiddle: Write a function that takes a 1D NumPy array as input and returns the count of unique elements in the array.\nExample: unique_count([1, 2, 3, 2, 4, 1, 5]) -&gt; 5\n\n\n\n\n\n\n\nRandom sample ands cumulative sum:\n\nRiddle: A fair coin is tossed 20 times, and we win 1£ for every head and lose 1£ for every tail. Assuming that we start with no money at the beginning, and that the seed of teh default random number generator is seed=1234, how much money do we have at every succesive step?\n\n\n\n\n\n\n\nRolling Window:\n\nRiddle: Write a function that takes a 1D NumPy array and a window size as input, and returns a 2D array where each row is a sliding window of the input array of a given size.\nFor example, a 1d array with a rolling window of size 3: rolling_window([1, 2, 3, 4, 5], 3) -&gt; [[1, 2, 3], [2, 3, 4], [3, 4, 5]]\n\nHint: you can use list comprehension and convert the final list to an array.\n\n\n\n\n\n\nProduct of elements:\n\nRiddle: The geometric mean of a number of observations \\(x_1, x_2,\\dots, x_n\\) is defined as \\(M = \\sqrt{x_1\\times x_2\\times \\dots x_n }\\). Define a custom function to calculate the geometric mean.\nExample: geometric_mean([1, 2, 3, 4, 5]) -&gt; 10.954451150103322\n\n\n\n\n\n\n\nVectorised calculations and visualisation:\n\nRiddle: Draw 100 thousand points uniformly distributed inside a circle of radius 1 centered at (0,0). Plot them using scatter() from matplotlib according to their radial coordinate:\n\nuse the hexadecimal colour \"#76d6ff\" for points at a distance below 0.5 from the origin$.\nuse the hexadecimal colour \"ffe701\" for points furtehr away.\n\n\nHint1: disk point picking is not trivial: https://mathworld.wolfram.com/DiskPointPicking.html\nHint2: For matplotlib’s plot, use the pixel style ',', and remmber to set the axis to be in the same units (\"equal\")"
   },
   {
-    "objectID": "10/slides_multidarray.html",
-    "href": "10/slides_multidarray.html",
-    "title": "Multi-dimensional Arrays",
-    "section": "",
-    "text": "numpy arrays can be multi-dimensional, not just 1D lists.\n\n1D array: a sequence of numbers\n2D array: a grid (rows and columns)\n3D array: a cuboid\nAnd so on…\n\nThe key property is shape - the size of each dimension."
-  },
-  {
     "objectID": "10/slides_multidarray.html#what-are-multi-dimensional-arrays",
     "href": "10/slides_multidarray.html#what-are-multi-dimensional-arrays",
     "title": "Multi-dimensional Arrays",
-    "section": "",
-    "text": "numpy arrays can be multi-dimensional, not just 1D lists.\n\n1D array: a sequence of numbers\n2D array: a grid (rows and columns)\n3D array: a cuboid\nAnd so on…\n\nThe key property is shape - the size of each dimension."
+    "section": "What are Multi-dimensional Arrays?",
+    "text": "What are Multi-dimensional Arrays?\nnumpy arrays can be multi-dimensional, not just 1D lists.\n\n1D array: a sequence of numbers\n2D array: a grid (rows and columns)\n3D array: a cuboid\nAnd so on…\n\nThe key property is shape - the size of each dimension."
   },
   {
     "objectID": "10/slides_multidarray.html#creating-a-2d-array",
@@ -575,11 +561,11 @@
     ]
   },
   {
-    "objectID": "10/exercises_part2_solutions.html",
-    "href": "10/exercises_part2_solutions.html",
+    "objectID": "10/exercises_part2_solutions.html#pair-programming-part-2",
+    "href": "10/exercises_part2_solutions.html#pair-programming-part-2",
     "title": "Answers",
-    "section": "",
-    "text": "One application for using a geometrical mask, like you have been developing, is when looking at images containing real objects like galaxies. In this case we have accessed a galaxy image as a png file. In reality, there are more specific file formats traditionally used to store this type of astronomical data but the principle is similar.\nWe can open the image of the galaxy using the following code. This uses a module called pillow (imported as PIL) which understands how to read image files and we can import the Image sub-module to open this file. We can convert that image into a numpy array object.\n\n\n\n\n\n\nIf we look at the shape of this image data we can see that is is 3D - it has height and width but also three entries for colour: Red, Green and Blue (RGB).\n\n\n\n\n\n\nAs we did when plotting the mask, we can use a matplotlib function called imshow() to display this image, but this time it knows how to interpret the three colour channels to display an image with colour.\n\n\n\n\n\n\nThis is sprial galaxy NGC 253, also known as the Sculpter Galaxy. If we wanted to mask this image so that only the pixels related to the galaxy remain, we can do so using a geometrical mask for an ellipse - similiar to the circular mask you have been developing but with a few additional parameters needed.\n\n\n\nThe inside_ellipse function defined below will allow you to check whether an (x, y) value is inside an ellipse with the supplied parameters. As we’ve seen in previous weeks, functions can be used to avoid having to repeat code.\n\n\n\n\n\n\n\n\nTo understand the parameters that can be passed to the inside_ellipse() function we need to consider the form of an ellipse. The equation govering the edge of an ellipse is similiar to a circle but instead of one radius, \\(r\\), there are now two parameters \\(a\\) and \\(b\\) defined as the semi-major and semi-minor axes (naming can be the other way round depending on which is larger).\nFor an ellipse centred at (\\(x_{0}\\), \\(y_{0}\\)) and with the semi-major axis parallel to the x-axis the equation of the edge of the ellipse would be:\n\\[ \\frac{(x-x_0)^2}{a^2} + \\frac{(y-y_0)^2}{b^2} = 1 \\]\nThis would look something like:\n\nHowever, for our example we also need to consider an ellipse at an angle away from the x-axis, alpha (\\(\\alpha\\)). The edge for this ellipse can be calculated using the full equation:\n\\[ \\frac{((x-x_0)\\cos\\alpha + (y-y_0)\\sin\\alpha)^2}{a^2} + \\frac{((x-x_0)\\sin\\alpha - (y-y_0)\\cos\\alpha)^2}{b^2} = 1 \\]\nThis would look like:\n\nThe parameters needed to use inside_ellipse function are: the centre of the ellipse, the semi-major and semi-minor axes and the angle, \\(\\alpha\\). For example:\n\n\n\n\n\n\n\n\n\n\nFor our example of the galaxy the parameters for a suitable ellipse are as follows:\n\ncentre position \\(x_0\\), \\(y_0\\) at (500, 470)\nsemi-major axis, \\(a\\), of 365\nsemi-minor axis, \\(b\\), of 70\nangle alpha, \\(\\alpha\\), of 38 degrees\n\n\nUse the inside_ellipse function to create an elliptical mask which could be used to mask the galaxy image so only the galaxy is included.\nApply this mask to each of the (R, G, B) channels of the image im (recall this is a 3D np.array object). Call the masked image im_masked.\n\nAs above, you can use the plotting code below which uses the matplotlib function imshow() to plot the 3D im_masked object as a colour image (or to plot a 2D image for one colour channel).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNow that we have masked out just the pixels related to the galaxy, one parameter we can derive is to calculate the galaxy brightness for a particular colour. Normally, this would not be done from an RGB image but we can use this to make an approximation.\nThe magnitude of an object is given by the equation:\n\\[ m_{AB} = -2.5\\log_{10}(f_v) + 8.90 \\]\nwhere: - \\(m_{AB}\\) is the magnitude (on the AB scale) - \\(f_v\\) is the spectral flux density (in units of Jansky, \\(Jy\\))\n\n\n\nWe can calculate an approximation of the spectral flux density, \\(f_{v}\\), by summing the pixel values from our image and by applying a scale factor of \\(2.8\\times10^{-7}\\).\nFrom your masked image of the galaxy, and using the details above, calculate an approximation of the magnitude of the Blue channel (the third channel) from this image.\nHow does this compare to the true value for “B (AB)”? - available here: http://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC+253&jsessionid=262A420D60A8A4D72D3384528AA0980A.main\nHint: - Additional numpy functions which will be useful: - sum() - https://numpy.org/doc/stable/reference/generated/numpy.sum.html - log10() - https://numpy.org/doc/stable/reference/generated/numpy.log10.html",
+    "section": "Pair programming: part 2",
+    "text": "Pair programming: part 2",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -590,8 +576,8 @@
     "objectID": "10/exercises_part2_solutions.html#masking-a-galaxy",
     "href": "10/exercises_part2_solutions.html#masking-a-galaxy",
     "title": "Answers",
-    "section": "",
-    "text": "One application for using a geometrical mask, like you have been developing, is when looking at images containing real objects like galaxies. In this case we have accessed a galaxy image as a png file. In reality, there are more specific file formats traditionally used to store this type of astronomical data but the principle is similar.\nWe can open the image of the galaxy using the following code. This uses a module called pillow (imported as PIL) which understands how to read image files and we can import the Image sub-module to open this file. We can convert that image into a numpy array object.\n\n\n\n\n\n\nIf we look at the shape of this image data we can see that is is 3D - it has height and width but also three entries for colour: Red, Green and Blue (RGB).\n\n\n\n\n\n\nAs we did when plotting the mask, we can use a matplotlib function called imshow() to display this image, but this time it knows how to interpret the three colour channels to display an image with colour.\n\n\n\n\n\n\nThis is sprial galaxy NGC 253, also known as the Sculpter Galaxy. If we wanted to mask this image so that only the pixels related to the galaxy remain, we can do so using a geometrical mask for an ellipse - similiar to the circular mask you have been developing but with a few additional parameters needed.",
+    "section": "Masking a galaxy",
+    "text": "Masking a galaxy\nOne application for using a geometrical mask, like you have been developing, is when looking at images containing real objects like galaxies. In this case we have accessed a galaxy image as a png file. In reality, there are more specific file formats traditionally used to store this type of astronomical data but the principle is similar.\nWe can open the image of the galaxy using the following code. This uses a module called pillow (imported as PIL) which understands how to read image files and we can import the Image sub-module to open this file. We can convert that image into a numpy array object.\n\n\n\n\n\n\nIf we look at the shape of this image data we can see that is is 3D - it has height and width but also three entries for colour: Red, Green and Blue (RGB).\n\n\n\n\n\n\nAs we did when plotting the mask, we can use a matplotlib function called imshow() to display this image, but this time it knows how to interpret the three colour channels to display an image with colour.\n\n\n\n\n\n\nThis is sprial galaxy NGC 253, also known as the Sculpter Galaxy. If we wanted to mask this image so that only the pixels related to the galaxy remain, we can do so using a geometrical mask for an ellipse - similiar to the circular mask you have been developing but with a few additional parameters needed.",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -602,8 +588,8 @@
     "objectID": "10/exercises_part2_solutions.html#creating-an-elliptical-mask",
     "href": "10/exercises_part2_solutions.html#creating-an-elliptical-mask",
     "title": "Answers",
-    "section": "",
-    "text": "The inside_ellipse function defined below will allow you to check whether an (x, y) value is inside an ellipse with the supplied parameters. As we’ve seen in previous weeks, functions can be used to avoid having to repeat code.\n\n\n\n\n\n\n\n\nTo understand the parameters that can be passed to the inside_ellipse() function we need to consider the form of an ellipse. The equation govering the edge of an ellipse is similiar to a circle but instead of one radius, \\(r\\), there are now two parameters \\(a\\) and \\(b\\) defined as the semi-major and semi-minor axes (naming can be the other way round depending on which is larger).\nFor an ellipse centred at (\\(x_{0}\\), \\(y_{0}\\)) and with the semi-major axis parallel to the x-axis the equation of the edge of the ellipse would be:\n\\[ \\frac{(x-x_0)^2}{a^2} + \\frac{(y-y_0)^2}{b^2} = 1 \\]\nThis would look something like:\n\nHowever, for our example we also need to consider an ellipse at an angle away from the x-axis, alpha (\\(\\alpha\\)). The edge for this ellipse can be calculated using the full equation:\n\\[ \\frac{((x-x_0)\\cos\\alpha + (y-y_0)\\sin\\alpha)^2}{a^2} + \\frac{((x-x_0)\\sin\\alpha - (y-y_0)\\cos\\alpha)^2}{b^2} = 1 \\]\nThis would look like:\n\nThe parameters needed to use inside_ellipse function are: the centre of the ellipse, the semi-major and semi-minor axes and the angle, \\(\\alpha\\). For example:\n\n\n\n\n\n\n\n\n\n\nFor our example of the galaxy the parameters for a suitable ellipse are as follows:\n\ncentre position \\(x_0\\), \\(y_0\\) at (500, 470)\nsemi-major axis, \\(a\\), of 365\nsemi-minor axis, \\(b\\), of 70\nangle alpha, \\(\\alpha\\), of 38 degrees\n\n\nUse the inside_ellipse function to create an elliptical mask which could be used to mask the galaxy image so only the galaxy is included.\nApply this mask to each of the (R, G, B) channels of the image im (recall this is a 3D np.array object). Call the masked image im_masked.\n\nAs above, you can use the plotting code below which uses the matplotlib function imshow() to plot the 3D im_masked object as a colour image (or to plot a 2D image for one colour channel).",
+    "section": "Creating an elliptical mask",
+    "text": "Creating an elliptical mask\nThe inside_ellipse function defined below will allow you to check whether an (x, y) value is inside an ellipse with the supplied parameters. As we’ve seen in previous weeks, functions can be used to avoid having to repeat code.\n\n\n\n\n\n\n\nEquations for an ellipse\nTo understand the parameters that can be passed to the inside_ellipse() function we need to consider the form of an ellipse. The equation govering the edge of an ellipse is similiar to a circle but instead of one radius, \\(r\\), there are now two parameters \\(a\\) and \\(b\\) defined as the semi-major and semi-minor axes (naming can be the other way round depending on which is larger).\nFor an ellipse centred at (\\(x_{0}\\), \\(y_{0}\\)) and with the semi-major axis parallel to the x-axis the equation of the edge of the ellipse would be:\n\\[ \\frac{(x-x_0)^2}{a^2} + \\frac{(y-y_0)^2}{b^2} = 1 \\]\nThis would look something like:\n\nHowever, for our example we also need to consider an ellipse at an angle away from the x-axis, alpha (\\(\\alpha\\)). The edge for this ellipse can be calculated using the full equation:\n\\[ \\frac{((x-x_0)\\cos\\alpha + (y-y_0)\\sin\\alpha)^2}{a^2} + \\frac{((x-x_0)\\sin\\alpha - (y-y_0)\\cos\\alpha)^2}{b^2} = 1 \\]\nThis would look like:\n\nThe parameters needed to use inside_ellipse function are: the centre of the ellipse, the semi-major and semi-minor axes and the angle, \\(\\alpha\\). For example:\n\n\n\n\n\n\n\n\n\nExercise B\nFor our example of the galaxy the parameters for a suitable ellipse are as follows:\n\ncentre position \\(x_0\\), \\(y_0\\) at (500, 470)\nsemi-major axis, \\(a\\), of 365\nsemi-minor axis, \\(b\\), of 70\nangle alpha, \\(\\alpha\\), of 38 degrees\n\n\nUse the inside_ellipse function to create an elliptical mask which could be used to mask the galaxy image so only the galaxy is included.\nApply this mask to each of the (R, G, B) channels of the image im (recall this is a 3D np.array object). Call the masked image im_masked.\n\nAs above, you can use the plotting code below which uses the matplotlib function imshow() to plot the 3D im_masked object as a colour image (or to plot a 2D image for one colour channel).",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -614,8 +600,8 @@
     "objectID": "10/exercises_part2_solutions.html#calculating-the-magnitude",
     "href": "10/exercises_part2_solutions.html#calculating-the-magnitude",
     "title": "Answers",
-    "section": "",
-    "text": "Now that we have masked out just the pixels related to the galaxy, one parameter we can derive is to calculate the galaxy brightness for a particular colour. Normally, this would not be done from an RGB image but we can use this to make an approximation.\nThe magnitude of an object is given by the equation:\n\\[ m_{AB} = -2.5\\log_{10}(f_v) + 8.90 \\]\nwhere: - \\(m_{AB}\\) is the magnitude (on the AB scale) - \\(f_v\\) is the spectral flux density (in units of Jansky, \\(Jy\\))\n\n\n\nWe can calculate an approximation of the spectral flux density, \\(f_{v}\\), by summing the pixel values from our image and by applying a scale factor of \\(2.8\\times10^{-7}\\).\nFrom your masked image of the galaxy, and using the details above, calculate an approximation of the magnitude of the Blue channel (the third channel) from this image.\nHow does this compare to the true value for “B (AB)”? - available here: http://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC+253&jsessionid=262A420D60A8A4D72D3384528AA0980A.main\nHint: - Additional numpy functions which will be useful: - sum() - https://numpy.org/doc/stable/reference/generated/numpy.sum.html - log10() - https://numpy.org/doc/stable/reference/generated/numpy.log10.html",
+    "section": "Calculating the magnitude",
+    "text": "Calculating the magnitude\nNow that we have masked out just the pixels related to the galaxy, one parameter we can derive is to calculate the galaxy brightness for a particular colour. Normally, this would not be done from an RGB image but we can use this to make an approximation.\nThe magnitude of an object is given by the equation:\n\\[ m_{AB} = -2.5\\log_{10}(f_v) + 8.90 \\]\nwhere: - \\(m_{AB}\\) is the magnitude (on the AB scale) - \\(f_v\\) is the spectral flux density (in units of Jansky, \\(Jy\\))\n\n\nExercise C\nWe can calculate an approximation of the spectral flux density, \\(f_{v}\\), by summing the pixel values from our image and by applying a scale factor of \\(2.8\\times10^{-7}\\).\nFrom your masked image of the galaxy, and using the details above, calculate an approximation of the magnitude of the Blue channel (the third channel) from this image.\nHow does this compare to the true value for “B (AB)”? - available here: http://simbad.u-strasbg.fr/simbad/sim-id?Ident=NGC+253&jsessionid=262A420D60A8A4D72D3384528AA0980A.main\nHint: - Additional numpy functions which will be useful: - sum() - https://numpy.org/doc/stable/reference/generated/numpy.sum.html - log10() - https://numpy.org/doc/stable/reference/generated/numpy.log10.html",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -623,23 +609,11 @@
     ]
   },
   {
-    "objectID": "10/exercises_part1_solutions.html",
-    "href": "10/exercises_part1_solutions.html",
-    "title": "Answers",
-    "section": "",
-    "text": "Create a 100 x 100 square grid containing a circle. The centre of the circle should be at position x = 40, y = 50 and have a radius of 10. Call your output circular_mask.\nBreak this idea down into the different steps: - Start by creating an array - how could you create an array of the right shape? - How would you turn the equation above into code? - How would you evaluate one (x, y) position to start with? - How do you move on to evaluate every position? - …\nImportant note: For numpy remember that the axes are opposite to what you would expect for an x-y grid - they store data as row-major meaning you access the row as the first index (y) and the column as the second index (x). This means position arr[1, 0] would be at position (0, 1) in x, y co-ordinates rather than (1, 0) as you may expect.\nWhen completed, you can use the plotting code below to show your mask. This uses a matplotlib function called imshow (documentation; example from image gallery) which can plot your 2D data on a grid.\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtended:\n\nConsider how you could create a mask for a rectangle rather than a circle (or a square)",
-    "crumbs": [
-      "Home",
-      "10 Multidimensional Arrays",
-      "Solutions - Part 1"
-    ]
-  },
-  {
     "objectID": "10/exercises_part1_solutions.html#pair-programming-part-1",
     "href": "10/exercises_part1_solutions.html#pair-programming-part-1",
     "title": "Answers",
-    "section": "",
-    "text": "Create a 100 x 100 square grid containing a circle. The centre of the circle should be at position x = 40, y = 50 and have a radius of 10. Call your output circular_mask.\nBreak this idea down into the different steps: - Start by creating an array - how could you create an array of the right shape? - How would you turn the equation above into code? - How would you evaluate one (x, y) position to start with? - How do you move on to evaluate every position? - …\nImportant note: For numpy remember that the axes are opposite to what you would expect for an x-y grid - they store data as row-major meaning you access the row as the first index (y) and the column as the second index (x). This means position arr[1, 0] would be at position (0, 1) in x, y co-ordinates rather than (1, 0) as you may expect.\nWhen completed, you can use the plotting code below to show your mask. This uses a matplotlib function called imshow (documentation; example from image gallery) which can plot your 2D data on a grid.\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtended:\n\nConsider how you could create a mask for a rectangle rather than a circle (or a square)",
+    "section": "Pair programming: part 1",
+    "text": "Pair programming: part 1\n\nExercise A\nCreate a 100 x 100 square grid containing a circle. The centre of the circle should be at position x = 40, y = 50 and have a radius of 10. Call your output circular_mask.\nBreak this idea down into the different steps: - Start by creating an array - how could you create an array of the right shape? - How would you turn the equation above into code? - How would you evaluate one (x, y) position to start with? - How do you move on to evaluate every position? - …\nImportant note: For numpy remember that the axes are opposite to what you would expect for an x-y grid - they store data as row-major meaning you access the row as the first index (y) and the column as the second index (x). This means position arr[1, 0] would be at position (0, 1) in x, y co-ordinates rather than (1, 0) as you may expect.\nWhen completed, you can use the plotting code below to show your mask. This uses a matplotlib function called imshow (documentation; example from image gallery) which can plot your 2D data on a grid.\n\n\n\n\n\n\n\n\n\n\n\n\n\nExtended:\n\nConsider how you could create a mask for a rectangle rather than a circle (or a square)",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -733,6 +707,13 @@
     ]
   },
   {
+    "objectID": "08/slides_working_with_numpy.html#indexing-and-random-data-generation",
+    "href": "08/slides_working_with_numpy.html#indexing-and-random-data-generation",
+    "title": "Working with NumPy Arrays",
+    "section": "Indexing and Random Data Generation",
+    "text": "Indexing and Random Data Generation"
+  },
+  {
     "objectID": "08/slides_working_with_numpy.html#overview",
     "href": "08/slides_working_with_numpy.html#overview",
     "title": "Working with NumPy Arrays",
@@ -803,18 +784,6 @@
     "text": "Summary\n\nIndexing: Integer, slicing, boolean\nViews vs Copies: Slicing creates views\nGeneration: arange, linspace, filled arrays\nRandom: Seed for reproducibility, pre-allocate for speed"
   },
   {
-    "objectID": "08/exercises_lecture_working_with_numpy_solutions.html",
-    "href": "08/exercises_lecture_working_with_numpy_solutions.html",
-    "title": "Working with NumPy",
-    "section": "",
-    "text": "Create a 1D NumPy array arr of integers from 10 to 19. Access the element at index 3.",
-    "crumbs": [
-      "Home",
-      "08 Working with NumPy",
-      "Solutions"
-    ]
-  },
-  {
     "objectID": "08/exercises_lecture_working_with_numpy_solutions.html#exercise-9-problem-solving-with-numpy",
     "href": "08/exercises_lecture_working_with_numpy_solutions.html#exercise-9-problem-solving-with-numpy",
     "title": "Working with NumPy",
@@ -827,23 +796,11 @@
     ]
   },
   {
-    "objectID": "07/lecture_intro_numpy.html",
-    "href": "07/lecture_intro_numpy.html",
-    "title": "The numpy module",
-    "section": "",
-    "text": "A collection of many functions is called a module. One of the most useful modules in Python is called numpy (numerical Python) – it contains many functions to deal with numerical programming. This is technically an extension to the Core Python functionality we’ve been focussing on so far but now comes as standard in most Python installations.\nThe numpy module builds on the core functionality but also adds additional features including:\n\nIt is performant which means it is well optimised\nIt offers additional numerical computing tools\nIt adds an additional object called an n-dimensional array\n\n\n\nOne thing we can use the numpy module for is to create a new object called a numpy array. This is another data structure, in addition to the in-built Python types we’ve been learning about, and is similiar to a list.\n\n\n\nNumpy arrays\n\nNumpy module (and arrays) are a Python extension (but often come as standard)  Ordered  Mutable  Less flexible - One data type per array  Allows implicit element-wise operations  Generally quicker (optimised) More memory efficient\n\nLists\n\nLists are part of Python in-built functionality  Ordered  Mutable  Very flexible - All types in any list  Needs explicit element-wise operations  Generally slower performance Less memory efficient\n\n\nWhen using these objects, list objects are highly flexible, in both content and shape whereas numpy.array objects are much more strict and require every item to be the same type and often work best when they have a consistent shape (e.g. 2x3 grid).\n\n\n\nnumpy.array objects are mutable, ordered container objects but must contain a specific object type and have n-dimensional shape.\nTo use the numpy module we first need to import it.\n\n\n\n\n\n\nThe as part of this import statement gives us a shorthand to use in the code when we want to access numpy, in this case np. This is the convention most often used for the numpy module. import statements themselves are the way we access additional Python modules such as numpy or matplotlib.\nOne way to create a numpy.array is from a list:\n\n\n\n\n\n\nwhere we need the np. at the start of the function to tell python to access the numpy module.\nWe can also index and slice numpy.arrays in a similar way to other iterable objects (i.e. objects with length like lists):\n\n\n\n\n\n\nAnd a numpy.array has an additional properties (attributes) called dtype which tells us what is contained within the array and shape which tells us the dimensions of the array.\n\n\n\n\n\n\n\n\n\nThe numpy module itself also provides some additional tools and syntax to complete simple operations more succinctly. For instance, we’ve shown before one way to act on every item in a list using a for loop:\n\n\n\n\n\n\nThere is actually a short hand for creating a new list using a for loop for very simple operations called a list comprehension.\n\n\n\n\n\n\nBut this is still more complex than using a numpy.array, where the same operation can be performed using an operator directly on the whole array:\n\n\n\n\n\n\n\n\n\nFor large numbers of elements the time difference between operations using lists and numpy.arrays can start to be measurable. We can quickly check this my importing the time module:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComparing the two operations we can see that performing this operation with the list takes longer than within a numpy.array (this is highly variable though):\n\n\n\n\n\n\nYou may recall, when we first introduced list and dict objects, we also mentioned other Python objects which were similar but with some differences in functionality (tuple and set objects). In Python, as in many languages, there are often many tools which can be used to complete a task and it’s up to you to choose the correct tool for the job. Overall, list objects may be more appropriate when you need to store a set of strings or if you don’t know the number of elements in advance (appending to a list is faster than appending to an numpy.array due to the way the data is stored in memory). Whereas numpy.array objects would be more appropriate when performance is a factor or for simpler numerical operations.",
-    "crumbs": [
-      "Home",
-      "07 Introduction to NumPy",
-      "The `numpy` module"
-    ]
-  },
-  {
     "objectID": "07/lecture_intro_numpy.html#what-is-the-numpy-module",
     "href": "07/lecture_intro_numpy.html#what-is-the-numpy-module",
     "title": "The numpy module",
-    "section": "",
-    "text": "A collection of many functions is called a module. One of the most useful modules in Python is called numpy (numerical Python) – it contains many functions to deal with numerical programming. This is technically an extension to the Core Python functionality we’ve been focussing on so far but now comes as standard in most Python installations.\nThe numpy module builds on the core functionality but also adds additional features including:\n\nIt is performant which means it is well optimised\nIt offers additional numerical computing tools\nIt adds an additional object called an n-dimensional array\n\n\n\nOne thing we can use the numpy module for is to create a new object called a numpy array. This is another data structure, in addition to the in-built Python types we’ve been learning about, and is similiar to a list.\n\n\n\nNumpy arrays\n\nNumpy module (and arrays) are a Python extension (but often come as standard)  Ordered  Mutable  Less flexible - One data type per array  Allows implicit element-wise operations  Generally quicker (optimised) More memory efficient\n\nLists\n\nLists are part of Python in-built functionality  Ordered  Mutable  Very flexible - All types in any list  Needs explicit element-wise operations  Generally slower performance Less memory efficient\n\n\nWhen using these objects, list objects are highly flexible, in both content and shape whereas numpy.array objects are much more strict and require every item to be the same type and often work best when they have a consistent shape (e.g. 2x3 grid).\n\n\n\nnumpy.array objects are mutable, ordered container objects but must contain a specific object type and have n-dimensional shape.\nTo use the numpy module we first need to import it.\n\n\n\n\n\n\nThe as part of this import statement gives us a shorthand to use in the code when we want to access numpy, in this case np. This is the convention most often used for the numpy module. import statements themselves are the way we access additional Python modules such as numpy or matplotlib.\nOne way to create a numpy.array is from a list:\n\n\n\n\n\n\nwhere we need the np. at the start of the function to tell python to access the numpy module.\nWe can also index and slice numpy.arrays in a similar way to other iterable objects (i.e. objects with length like lists):\n\n\n\n\n\n\nAnd a numpy.array has an additional properties (attributes) called dtype which tells us what is contained within the array and shape which tells us the dimensions of the array.\n\n\n\n\n\n\n\n\n\nThe numpy module itself also provides some additional tools and syntax to complete simple operations more succinctly. For instance, we’ve shown before one way to act on every item in a list using a for loop:\n\n\n\n\n\n\nThere is actually a short hand for creating a new list using a for loop for very simple operations called a list comprehension.\n\n\n\n\n\n\nBut this is still more complex than using a numpy.array, where the same operation can be performed using an operator directly on the whole array:\n\n\n\n\n\n\n\n\n\nFor large numbers of elements the time difference between operations using lists and numpy.arrays can start to be measurable. We can quickly check this my importing the time module:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComparing the two operations we can see that performing this operation with the list takes longer than within a numpy.array (this is highly variable though):\n\n\n\n\n\n\nYou may recall, when we first introduced list and dict objects, we also mentioned other Python objects which were similar but with some differences in functionality (tuple and set objects). In Python, as in many languages, there are often many tools which can be used to complete a task and it’s up to you to choose the correct tool for the job. Overall, list objects may be more appropriate when you need to store a set of strings or if you don’t know the number of elements in advance (appending to a list is faster than appending to an numpy.array due to the way the data is stored in memory). Whereas numpy.array objects would be more appropriate when performance is a factor or for simpler numerical operations.",
+    "section": "What is the numpy module?",
+    "text": "What is the numpy module?\nA collection of many functions is called a module. One of the most useful modules in Python is called numpy (numerical Python) – it contains many functions to deal with numerical programming. This is technically an extension to the Core Python functionality we’ve been focussing on so far but now comes as standard in most Python installations.\nThe numpy module builds on the core functionality but also adds additional features including:\n\nIt is performant which means it is well optimised\nIt offers additional numerical computing tools\nIt adds an additional object called an n-dimensional array\n\n\nNumpy arrays vs lists\nOne thing we can use the numpy module for is to create a new object called a numpy array. This is another data structure, in addition to the in-built Python types we’ve been learning about, and is similiar to a list.\n\n\n\nNumpy arrays\n\nNumpy module (and arrays) are a Python extension (but often come as standard)  Ordered  Mutable  Less flexible - One data type per array  Allows implicit element-wise operations  Generally quicker (optimised) More memory efficient\n\nLists\n\nLists are part of Python in-built functionality  Ordered  Mutable  Very flexible - All types in any list  Needs explicit element-wise operations  Generally slower performance Less memory efficient\n\n\nWhen using these objects, list objects are highly flexible, in both content and shape whereas numpy.array objects are much more strict and require every item to be the same type and often work best when they have a consistent shape (e.g. 2x3 grid).\n\n\nNumpy arrays\nnumpy.array objects are mutable, ordered container objects but must contain a specific object type and have n-dimensional shape.\nTo use the numpy module we first need to import it.\n\n\n\n\n\n\nThe as part of this import statement gives us a shorthand to use in the code when we want to access numpy, in this case np. This is the convention most often used for the numpy module. import statements themselves are the way we access additional Python modules such as numpy or matplotlib.\nOne way to create a numpy.array is from a list:\n\n\n\n\n\n\nwhere we need the np. at the start of the function to tell python to access the numpy module.\nWe can also index and slice numpy.arrays in a similar way to other iterable objects (i.e. objects with length like lists):\n\n\n\n\n\n\nAnd a numpy.array has an additional properties (attributes) called dtype which tells us what is contained within the array and shape which tells us the dimensions of the array.\n\n\n\n\n\n\n\n\nElement-wise operations\nThe numpy module itself also provides some additional tools and syntax to complete simple operations more succinctly. For instance, we’ve shown before one way to act on every item in a list using a for loop:\n\n\n\n\n\n\nThere is actually a short hand for creating a new list using a for loop for very simple operations called a list comprehension.\n\n\n\n\n\n\nBut this is still more complex than using a numpy.array, where the same operation can be performed using an operator directly on the whole array:\n\n\n\n\n\n\n\n\nOperation speed\nFor large numbers of elements the time difference between operations using lists and numpy.arrays can start to be measurable. We can quickly check this my importing the time module:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComparing the two operations we can see that performing this operation with the list takes longer than within a numpy.array (this is highly variable though):\n\n\n\n\n\n\nYou may recall, when we first introduced list and dict objects, we also mentioned other Python objects which were similar but with some differences in functionality (tuple and set objects). In Python, as in many languages, there are often many tools which can be used to complete a task and it’s up to you to choose the correct tool for the job. Overall, list objects may be more appropriate when you need to store a set of strings or if you don’t know the number of elements in advance (appending to a list is faster than appending to an numpy.array due to the way the data is stored in memory). Whereas numpy.array objects would be more appropriate when performance is a factor or for simpler numerical operations.",
     "crumbs": [
       "Home",
       "07 Introduction to NumPy",
@@ -1081,6 +1038,13 @@
     "title": "Week 5: Solutions",
     "section": "Challenge 3: Chemistry",
     "text": "Challenge 3: Chemistry\nTo run the solutions for this challenge you must first run the below code.\n\n\n\n\n\n\nTask 1: Verifying Elements. Here is an example solution to this problem.\n\n\n\n\n\n\n\nDemonstrator Notes: Students will still be building confidence with dictionaries at this point. Try to provide simple examples where possible to help them get to grips with the idea of keys and values.\n\nTask 2: Verifying the Atomic Number. Here is an example answer to task 2.\n\n\n\n\n\n\n\nDemonstrator Notes: Students who skim the text may miss that the number of protons is the atomic number in the periodic table. If they ask about this, encourage them to look back through the text for clarification.\n\nTask 3: Counting Electrons, Protons and Neutrons. Here is some example code for task 3:\n\n\n\n\n\n\n\nDemonstrator Notes: Students who skim the text may miss the fact that the number of protons is the same as the number of electrons. Encourage students who are unsure to CTRL+F for the word electron.\n\nTask 4: Group and Period. Example code for this task is given below.\n\n\n\n\n\n\n\nDemonstrator Notes: This question is laborious but not difficult once you understand the logic. The basic idea is to break the table down into chunks for which the atomic number can be used to predict the group and period. For instance, along the fourth row, the period is 4 and the group is num_protons - 18. If students are struggling with this question, encourage them to narrow their focus to a smaller segment of the table and work with that.\n\nTask 5: Isotope Names. An example solution for this is given below:\n\n\n\n\n\n\n\nDemonstrator Notes: Compared to the previous questions, this is a little easier. Try not to give too much direct assistance on this question, as most students should be able to complete it. The main errors expected on this question are TypeErrors due to students forgetting to cast the string values to integers.\n\nTask 6: Categorizing Isotopes. Here is an example solution to this task.\n\n\n\n\n\n\n\nDemonstrator Notes: This question is much easier if you use the group and period computed in task 4. If students are stuck, encourage them to think about which of the previous tasks might help them here, and highlight that they can use the functions they have already written. To understand the logic of the solution, it helps to draw out a rough periodic table on paper and shade each section covered by successive clauses of the if statement."
+  },
+  {
+    "objectID": "05/week_05_slides.html#week-5-consolidation",
+    "href": "05/week_05_slides.html#week-5-consolidation",
+    "title": "Introduction to Coding and Data Analysis for Scientists",
+    "section": "Week 5: Consolidation",
+    "text": "Week 5: Consolidation"
   },
   {
     "objectID": "05/week_05_slides.html#todays-lecture",
@@ -1328,18 +1292,6 @@
     ]
   },
   {
-    "objectID": "04/week_04_functions_beginner.html",
-    "href": "04/week_04_functions_beginner.html",
-    "title": "Beginner: Defining Functions",
-    "section": "",
-    "text": "Welcome Page\nBeginner: Defining Functions\n\nWhat is a Function?\nAnatomy of a Function\nInputs and Outputs\nVariable Scope\nExercises\n\nIntermediate: Flexible Inputs and Outputs\nAdvanced: Lambda Functions and Functional Programming\nSlides (Powerpoint)",
-    "crumbs": [
-      "Home",
-      "04 Functions",
-      "Beginner: Defining Functions"
-    ]
-  },
-  {
     "objectID": "04/week_04_functions_beginner.html#what-is-a-function",
     "href": "04/week_04_functions_beginner.html#what-is-a-function",
     "title": "Beginner: Defining Functions",
@@ -1433,6 +1385,13 @@
     "title": "Loops - Solutions",
     "section": "Advanced: Comprehensions",
     "text": "Advanced: Comprehensions\nQuestion 1: The solution is below:\n\n\n\n\n\n\n\nDemonstrator Notes: This question is reasonably straightforward and designed to give students practice with the syntax of comprehensions. If, even with help, a student is really struggling with this, suggest that they drop a difficulty level and look at the intermediate material.\n\nQuestion 2: The answer to this question is as follows:\n\n\n\n\n\n\n\nDemonstrator Notes: The “trick” to this question is to convert the integer to a string and loop over the characters of the string. A student who doesn’t spot this immediately is unlikely to realise this is how to solve the problem later. So, for this question, it is fine to give them a guided solution rather than trying to give prompts.\n\nQuestion 3: Below is list comprehension for this question.\n\n\n\n\n\n\n\nDemonstrator Notes: This question is challenging and it is expected that many students will struggle with the inner list comprehension. If a student is struggling, focus on a single value of n and talk them through how you might check that n is pluriperfect.\n\nQuestion 4: The solution is given below:\n\n\n\n\n\n\n\nDemonstrator Notes: The main objective of this question is for students to recognise that the set comprehension is the most appropriate choice when you need to list unique values. If they are using some other form of comprehension, please prompt them to reconsider this decision.\n\nQuestion 5: The correct answer to this question is to use a generator comprehension, so that the values inside the comprehension are computed lazily (only when needed). If we use a list comprehension for this task, we will end up trying to compute 10000000000 values instantly and crash the memory.\n\nDemonstrator Notes: The actual code for this answer would be very slow, as it is performing a very large computation. This is why the students have been told not to implement any code. However, the equivalent computation, when performed with a list comprehension, would consume too much memory and could crash the notebook entirely, so the generator comprehension is still preferable. If the students ask, tell them that we will cover more efficient tools for this task later in the course when we look at numpy."
+  },
+  {
+    "objectID": "03/week_03_slides.html#week-3-loops",
+    "href": "03/week_03_slides.html#week-3-loops",
+    "title": "Introduction to Coding and Data Analysis for Scientists",
+    "section": "Week 3: Loops",
+    "text": "Week 3: Loops"
   },
   {
     "objectID": "03/week_03_slides.html#todays-lecture",
@@ -1658,6 +1617,13 @@
     "title": "Week 2: Solutions",
     "section": "Advanced: Conditional Expressions and Lazy Evaluation",
     "text": "Advanced: Conditional Expressions and Lazy Evaluation\nQuestion 1: An answer to this question is given below:\n\n\n\n\n\n\n\nDemonstrator Notes: The logic in this question is very similar to the absolute value example in the Conditional Expressions section. If students are unsure what to do here, begin by referring them back to this example.\n\nQuestion 2: The answers to this question, alongside commented code are given below:\n\n\n\n\n\n\n\nDemonstrator Notes: Explanations of the behaviour are given below:\n\nThe first statement gives a division by zero error because the left-hand side is True, so Python must also evaluate the right-hand side to determine the result of the and.\nThe second statement does not throw an error: since the left-hand side is False, Python stops there and assigns False directly to my_variable without checking the right-hand side.\nThe third statement avoids the error for the same reason as the second. Wrapping the code in str() means my_variable is assigned the string value \"False\" instead of the boolean value False.\nThe fourth case again causes a division by zero error. This is because str(False) is the string \"False\", which is a truthy value in Python (the only Falsy string is the empty string \"\"). Since it is not False, Python must evaluate the second argument 1/0, which triggers the error.\n\n\nQuestion 3: When Python evaluates an and expression, it checks the left-hand side first.\n\nIf my_boolean is True, the right-hand side (print(...)) must also be evaluated, so the message is printed.\nIf my_boolean is False, Python stops immediately, as it knows the and must be False, and the right-hand side is never run - so nothing is printed.\n\n\nDemonstrator Notes: If students are struggling with this question, first refer them to the text in the Lazy Evaluation section. This section offers a similar explanation to the above text.\n\nQuestion 4: An answer to this question is given below:\n\n\n\n\n\n\n\nDemonstrator Notes: This question may be challenging for students who are still new to Boolean logic. Encourage them to first rewrite the statements in plain English before attempting to code, drawing clear links between the and, or, and not operators and their plain-English meanings.\n\nQuestion 5: The rule for evaluating x or y is:\n\nIf x is Truthy, return x.\nIf x is Falsy, return y.\n\nThis is the mirror image of how and works. Some example code is given by:\n\n\n\n\n\n\n\nDemonstrator Notes: The reasoning behind the answer is as follows. Suppose x and y are Boolean values and we want to evaluate x or y. We would do the following\n\nFirst check x. If x is True, then the whole or expression is True and there is no need to check y. In this case, we return x.\nIf x is False, then we must check y. If y is True, the whole expression is True; otherwise, it is False. In either case, the result is the truth value of y, so we return y.\n\nGeneralising from Booleans, we replace True with Truthy and False with Falsy, giving the final rule:\n\nIf x is Truthy, return x.\n\nIf x is Falsy, return y."
+  },
+  {
+    "objectID": "02/week_02_slides.html#week-2-booleans-and-conditionals",
+    "href": "02/week_02_slides.html#week-2-booleans-and-conditionals",
+    "title": "Introduction to Coding and Data Analysis for Scientists",
+    "section": "Week 2: Booleans and Conditionals",
+    "text": "Week 2: Booleans and Conditionals"
   },
   {
     "objectID": "02/week_02_slides.html#todays-lecture",
@@ -2191,6 +2157,13 @@
       "01 Introduction to Data Types",
       "Beginner: Basic Data Types"
     ]
+  },
+  {
+    "objectID": "01/week_01_slides.html#week-1-introduction-and-data-types",
+    "href": "01/week_01_slides.html#week-1-introduction-and-data-types",
+    "title": "Introduction to Coding and Data Analysis for Scientists",
+    "section": "Week 1: Introduction and Data Types",
+    "text": "Week 1: Introduction and Data Types"
   },
   {
     "objectID": "01/week_01_slides.html#todays-lecture",
@@ -2791,18 +2764,6 @@
     ]
   },
   {
-    "objectID": "04/week_04_functions_intermediate.html",
-    "href": "04/week_04_functions_intermediate.html",
-    "title": "Intermediate: Flexible Inputs and Outputs",
-    "section": "",
-    "text": "Welcome Page\nBeginner: Defining Functions\nIntermediate: Flexible Inputs and Outputs\n\nParameters and Arguments\nArbitrary Positional and Keyword Arguments\nPositional-Only and Keyword-Only Arguments\nMultiple Returns\nRecursion\nExercises\n\nAdvanced: Lambda Functions and Functional Programming\nSlides (Powerpoint)",
-    "crumbs": [
-      "Home",
-      "04 Functions",
-      "Intermediate: Flexible Inputs and Outputs"
-    ]
-  },
-  {
     "objectID": "04/week_04_functions_intermediate.html#parameters-and-arguments",
     "href": "04/week_04_functions_intermediate.html#parameters-and-arguments",
     "title": "Intermediate: Flexible Inputs and Outputs",
@@ -2873,6 +2834,13 @@
       "04 Functions",
       "Intermediate: Flexible Inputs and Outputs"
     ]
+  },
+  {
+    "objectID": "04/week_04_slides.html#week-4-functions",
+    "href": "04/week_04_slides.html#week-4-functions",
+    "title": "Introduction to Coding and Data Analysis for Scientists",
+    "section": "Week 4: Functions",
+    "text": "Week 4: Functions"
   },
   {
     "objectID": "04/week_04_slides.html#todays-lecture",
@@ -3171,18 +3139,11 @@
     "text": "Challenge 3: Chemistry\nTo run the solutions for this challenge you must first run the below code.\n\n\n\n\n\n\nTask 1: Verifying Elements. Here is an example solution to this problem.\n\n\n\n\n\n\nTask 2: Verifying the Atomic Number. Here is an example answer to task 2.\n\n\n\n\n\n\nTask 3: Counting Electrons, Protons and Neutrons. Here is some example code for task 3:\n\n\n\n\n\n\nTask 4: Group and Period. Example code for this task is given below.\n\n\n\n\n\n\nTask 5: Isotope Names. An example solution for this is given below:\n\n\n\n\n\n\nTask 6: Categorizing Isotopes. Here is an example solution to this task."
   },
   {
-    "objectID": "07/07_intro_numpy_slides.html",
-    "href": "07/07_intro_numpy_slides.html",
-    "title": "The numpy module",
-    "section": "",
-    "text": "By the end of this lecture, you will be able to:\n\nExplain what the NumPy module is and why it is used\nCreate and manipulate NumPy arrays\nPerform element-wise operations and mathematical functions on arrays\nCompare NumPy arrays with Python lists in terms of performance and functionality\nUse basic aggregation and array manipulation functions in NumPy"
-  },
-  {
     "objectID": "07/07_intro_numpy_slides.html#aims",
     "href": "07/07_intro_numpy_slides.html#aims",
     "title": "The numpy module",
-    "section": "",
-    "text": "By the end of this lecture, you will be able to:\n\nExplain what the NumPy module is and why it is used\nCreate and manipulate NumPy arrays\nPerform element-wise operations and mathematical functions on arrays\nCompare NumPy arrays with Python lists in terms of performance and functionality\nUse basic aggregation and array manipulation functions in NumPy"
+    "section": "Aims",
+    "text": "Aims\nBy the end of this lecture, you will be able to:\n\nExplain what the NumPy module is and why it is used\nCreate and manipulate NumPy arrays\nPerform element-wise operations and mathematical functions on arrays\nCompare NumPy arrays with Python lists in terms of performance and functionality\nUse basic aggregation and array manipulation functions in NumPy"
   },
   {
     "objectID": "07/07_intro_numpy_slides.html#what-is-numpy",
@@ -3453,18 +3414,6 @@
     ]
   },
   {
-    "objectID": "08/exercises_lecture_working_with_numpy.html",
-    "href": "08/exercises_lecture_working_with_numpy.html",
-    "title": "Working with numpy: Exercises",
-    "section": "",
-    "text": "Create a 1D NumPy array arr of integers from 10 to 19. Access the element at index 3.",
-    "crumbs": [
-      "Home",
-      "08 Working with NumPy",
-      "Working with `numpy`: Exercises"
-    ]
-  },
-  {
     "objectID": "08/exercises_lecture_working_with_numpy.html#exercise-9-problem-solving-with-numpy",
     "href": "08/exercises_lecture_working_with_numpy.html#exercise-9-problem-solving-with-numpy",
     "title": "Working with numpy: Exercises",
@@ -3597,18 +3546,11 @@
     ]
   },
   {
-    "objectID": "09/slides_intro_matplotlib.html",
-    "href": "09/slides_intro_matplotlib.html",
-    "title": "Introduction to Matplotlib",
-    "section": "",
-    "text": "Project 2 is being released this week (Wednesday 19 at 12h00)\nThe tasks require you to solve a scientific problem and complete a template Notebook.\nYou will have to write some code and some reflections on your code\nNo use of autograding: follow the instructions on Blackboard\n\nDownload from Blackboard\nUpload to Noteable for editing\nComplete the asssignment\nDownload and upload back to the submission point on Blackboard\n\nThe assignment will be marked by your tutors."
-  },
-  {
     "objectID": "09/slides_intro_matplotlib.html#before-we-start",
     "href": "09/slides_intro_matplotlib.html#before-we-start",
     "title": "Introduction to Matplotlib",
-    "section": "",
-    "text": "Project 2 is being released this week (Wednesday 19 at 12h00)\nThe tasks require you to solve a scientific problem and complete a template Notebook.\nYou will have to write some code and some reflections on your code\nNo use of autograding: follow the instructions on Blackboard\n\nDownload from Blackboard\nUpload to Noteable for editing\nComplete the asssignment\nDownload and upload back to the submission point on Blackboard\n\nThe assignment will be marked by your tutors."
+    "section": "Before we start",
+    "text": "Before we start\n\nProject 2 release\n\nProject 2 is being released this week (Wednesday 19 at 12h00)\nThe tasks require you to solve a scientific problem and complete a template Notebook.\nYou will have to write some code and some reflections on your code\nNo use of autograding: follow the instructions on Blackboard\n\nDownload from Blackboard\nUpload to Noteable for editing\nComplete the asssignment\nDownload and upload back to the submission point on Blackboard\n\nThe assignment will be marked by your tutors."
   },
   {
     "objectID": "09/slides_intro_matplotlib.html#before-we-start-1",
@@ -3702,23 +3644,11 @@
     "text": "Workshop today\n\nIn the lecture, you will find some inline Exercises A and B demonstrating the rudimenst of plotting: we will go through this together to discover the essential syntax.\nYou will then be able to complete Exercise C where we read in some data and plot it.\nYou will finally be able to experiment with matplotlib in a separate sheet named fun_matplotlib_decoration.ipynb"
   },
   {
-    "objectID": "10/exercises_part1.html",
-    "href": "10/exercises_part1.html",
-    "title": "Creating a mask containing a circle",
-    "section": "",
-    "text": "As part of this activity you have been split into pairs/threes and are being asked to create code together using a technique called pair programming.\nFor this exercise, one of you will be writing the code (the driver) and the others will be directing and advising on what should be written (the navigator(s)) with lots of discussion in between. Decide between yourselves who would like each role to start with. For the second exercise you will swap some of your roles but carry on working together in the same pairs/threes.",
-    "crumbs": [
-      "Home",
-      "10 Multidimensional Arrays",
-      "Creating a mask containing a circle"
-    ]
-  },
-  {
     "objectID": "10/exercises_part1.html#pair-programming-part-1",
     "href": "10/exercises_part1.html#pair-programming-part-1",
     "title": "Creating a mask containing a circle",
-    "section": "",
-    "text": "As part of this activity you have been split into pairs/threes and are being asked to create code together using a technique called pair programming.\nFor this exercise, one of you will be writing the code (the driver) and the others will be directing and advising on what should be written (the navigator(s)) with lots of discussion in between. Decide between yourselves who would like each role to start with. For the second exercise you will swap some of your roles but carry on working together in the same pairs/threes.",
+    "section": "Pair programming: part 1",
+    "text": "Pair programming: part 1\nAs part of this activity you have been split into pairs/threes and are being asked to create code together using a technique called pair programming.\nFor this exercise, one of you will be writing the code (the driver) and the others will be directing and advising on what should be written (the navigator(s)) with lots of discussion in between. Decide between yourselves who would like each role to start with. For the second exercise you will swap some of your roles but carry on working together in the same pairs/threes.",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
@@ -3750,23 +3680,11 @@
     ]
   },
   {
-    "objectID": "10/exercises_part2.html",
-    "href": "10/exercises_part2.html",
-    "title": "Using a mask",
-    "section": "",
-    "text": "For the second part of this activity you will remain in the same pairs/threes as the first part and you should continue writing code in the same way using pair programming. However, you should swap your roles, so one of the people directing (the navigator) should now be writing the code (the driver) and vice versa.",
-    "crumbs": [
-      "Home",
-      "10 Multidimensional Arrays",
-      "Using a mask"
-    ]
-  },
-  {
     "objectID": "10/exercises_part2.html#pair-programming-part-2",
     "href": "10/exercises_part2.html#pair-programming-part-2",
     "title": "Using a mask",
-    "section": "",
-    "text": "For the second part of this activity you will remain in the same pairs/threes as the first part and you should continue writing code in the same way using pair programming. However, you should swap your roles, so one of the people directing (the navigator) should now be writing the code (the driver) and vice versa.",
+    "section": "Pair programming: part 2",
+    "text": "Pair programming: part 2\nFor the second part of this activity you will remain in the same pairs/threes as the first part and you should continue writing code in the same way using pair programming. However, you should swap your roles, so one of the people directing (the navigator) should now be writing the code (the driver) and vice versa.",
     "crumbs": [
       "Home",
       "10 Multidimensional Arrays",
