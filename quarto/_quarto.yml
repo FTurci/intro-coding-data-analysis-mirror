@@ -385,6 +385,10 @@ website:
     left: "© 2025 Introduction to Coding and Data Analysis"
     # right: "Built with [Quarto](https://quarto.org/)"
 
+filters:
+  - path: mpl-autoshow.lua
+    at: pre-ast
+
 format:
   live-html:
     include-in-header:
